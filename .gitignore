@@ -1,0 +1,19 @@
+# Files to ignore for deployment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+.DS_Store
+*.log
+.git/
+*.mp4
+*.avi
+*.mov
+uploads/
+results/
+Small video Mall shopping mall video shopping mall CCTV camera video no copyright full HD 4K video.mp4
+mall_analytics_report.json
+mall_crowd_heatmap.png

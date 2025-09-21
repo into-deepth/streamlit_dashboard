@@ -1,0 +1,27 @@
+# Core dependencies for Streamlit Cloud deployment
+streamlit>=1.28.0
+opencv-python-headless
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+pillow
+pyyaml
+ujson
+altair
+pydeck
+tqdm
+
+# PyTorch CPU version for cloud deployment (smaller and faster for CPU-only)
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# YOLO and detection libraries
+ultralytics
+gdown
+
+# Additional utilities
+requests
